@@ -75,6 +75,11 @@ BDEPEND="
 
 QA_FLAGS_IGNORED="usr/bin/zedit"
 
+PATCHES=(
+	# https://github.com/zed-industries/zed/commit/82c111dedc550d59edf8b0d1ad690ed556272646
+	"${FILESDIR}/${PN}-1.34.0-llama-cpp-thinking-effort.patch"
+)
+
 APP_CLI="zedit"
 APP_ICON="zed"
 APP_ID="dev.zed.Zed-Preview"
